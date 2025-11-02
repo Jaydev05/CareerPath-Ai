@@ -22,7 +22,7 @@ const Stage1 = () => {
 
   const handleMarkChange = (subjectId, value) => {
     const numValue = parseFloat(value);
-    if (value === '' || (numValue >= 0 && numValue <= 100)) {
+    if (value === '' || (numValue >= 0 && numValue <= 10)) {
       setMarks({ ...marks, [subjectId]: value });
     }
   };
