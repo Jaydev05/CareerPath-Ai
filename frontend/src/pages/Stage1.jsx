@@ -104,44 +104,41 @@ const Stage1 = () => {
             </CardContent>
           </Card>
 
-          {/* Subjects by Semester */}
-          {Object.keys(groupedSubjects).sort().map((semester) => (
-            <motion.div
-              key={semester}
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: parseInt(semester) * 0.1 }}
-              className="mb-6"
-            >
-              <Card>
-                <CardHeader>
-                  <CardTitle>Semester {semester}</CardTitle>
-                  <CardDescription>
-                    {groupedSubjects[semester].length} subjects
-                  </CardDescription>
-                </CardHeader>
-                <CardContent>
-                  <div className="grid md:grid-cols-2 gap-4">
-                    {groupedSubjects[semester].map((subject) => (
-                      <div key={subject.id}>
-                        <Label htmlFor={subject.id}>{subject.name}</Label>
-                        <Input
-                          id={subject.id}
-                          type="number"
-                          min="0"
-                          max="100"
-                          placeholder="Enter marks (0-100)"
-                          value={marks[subject.id] || ''}
-                          onChange={(e) => handleMarkChange(subject.id, e.target.value)}
-                          className="mt-1"
-                        />
-                      </div>
-                    ))}
-                  </div>
-                </CardContent>
-              </Card>
-            </motion.div>
-          ))}
+          {/* All Subjects Grid */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            className="mb-6"
+          >
+            <Card>
+              <CardHeader>
+                <CardTitle>All Subjects</CardTitle>
+                <CardDescription>
+                  {subjects.length} subjects - Enter GPA (0-10 scale)
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <div className="grid md:grid-cols-3 gap-4">
+                  {subjects.map((subject) => (
+                    <div key={subject.id}>
+                      <Label htmlFor={subject.id}>{subject.name}</Label>
+                      <Input
+                        id={subject.id}
+                        type="number"
+                        min="0"
+                        max="10"
+                        step="0.1"
+                        placeholder="Enter GPA (0-10)"
+                        value={marks[subject.id] || ''}
+                        onChange={(e) => handleMarkChange(subject.id, e.target.value)}
+                        className="mt-1"
+                      />
+                    </div>
+                  ))}
+                </div>
+              </CardContent>
+            </Card>
+          </motion.div>
 
           {/* Analysis Section */}
           {suggestedDomains.length > 0 && (
