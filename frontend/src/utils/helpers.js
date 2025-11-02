@@ -63,9 +63,10 @@ export const formatDate = (date) => {
 // Analyze domain from marks
 export const analyzeDomain = (marks) => {
   const domains = {
-    'Data Science & AI': ['machineLearning', 'ai', 'bdaBlockchain', 'math1', 'math2', 'math3'],
+    'Data Science & AI': ['machineLearning', 'ai', 'bda', 'math1', 'math2', 'math3'],
+    'Blockchain & Distributed Systems': ['blockchain', 'computerNetworks', 'dbms', 'cloudComputing'],
     'Web Development': ['cProg', 'oopJava', 'dbms', 'devEng', 'cloudComputing'],
-    'Systems & Networks': ['compArch', 'computerNetworks', 'os', 'cloudComputing'],
+    'Systems & Networks': ['compArch', 'computerNetworks', 'cloudComputing'],
     'Core Computer Science': ['dataStructures', 'toc', 'compilerDesign', 'softwareEng']
   };
 
