@@ -91,14 +91,14 @@ const Stage1 = () => {
                   <p className="text-xs text-gray-500">{Object.keys(marks).filter(k => marks[k]).length}/{subjects.length} subjects</p>
                 </div>
                 <div>
-                  <p className="text-sm text-gray-600">Average Marks</p>
+                  <p className="text-sm text-gray-600">Average GPA</p>
                   <p className="text-2xl font-bold text-green-600">{averageMarks.toFixed(2)}</p>
-                  <p className="text-xs text-gray-500">Out of 100</p>
+                  <p className="text-xs text-gray-500">Out of 10</p>
                 </div>
                 <div>
-                  <p className="text-sm text-gray-600">Total Marks</p>
-                  <p className="text-2xl font-bold text-purple-600">{totalMarks.toFixed(0)}</p>
-                  <p className="text-xs text-gray-500">Out of {subjects.length * 100}</p>
+                  <p className="text-sm text-gray-600">Total GPA</p>
+                  <p className="text-2xl font-bold text-purple-600">{totalMarks.toFixed(2)}</p>
+                  <p className="text-xs text-gray-500">Out of {subjects.length * 10}</p>
                 </div>
               </div>
             </CardContent>
