@@ -9,7 +9,7 @@ import { Label } from '@/components/ui/label';
 import Sidebar from '@/components/layout/Sidebar';
 import Navbar from '@/components/layout/Navbar';
 import useExamStore from '@/store/examStore';
-import { subjects, groupedSubjects } from '@/data/subjects';
+import { subjects } from '@/data/subjects';
 import { analyzeDomain } from '@/utils/helpers';
 import { Badge } from '@/components/ui/badge';
 import { toast } from 'sonner';
