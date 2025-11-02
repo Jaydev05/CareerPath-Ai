@@ -75,8 +75,8 @@ const Stage1 = () => {
                 <BookOpen className="w-6 h-6 text-white" />
               </div>
               <div>
-                <h2 className="text-3xl font-bold text-gray-900">Stage 1: Academic Marks Entry</h2>
-                <p className="text-gray-600">Enter your marks for all 28 subjects</p>
+                <h2 className="text-3xl font-bold text-gray-900">Stage 1: Academic GPA Entry</h2>
+                <p className="text-gray-600">Enter your GPA for all 29 subjects</p>
               </div>
             </div>
           </motion.div>
